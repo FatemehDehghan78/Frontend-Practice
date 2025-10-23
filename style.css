@@ -1,0 +1,106 @@
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('./vazirmatn-master/fonts/webfonts/Vazirmatn[wght].woff2') format('woff2'),
+         url('./vazirmatn-master/fonts/webfonts/Vazirmatn-Thin.woff2') format('woff'),
+         url('./vazirmatn-master/fonts/webfonts/Vazirmatn-ExtraBold.woff2') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+html, body {
+   font-family: 'Vazirmatn', sans-serif;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  direction: rtl;
+}
+.container{
+    background-color: #11420D;
+    width: 1030px;
+    height: 150px;
+    text-align: center;
+    margin:auto;
+    margin-top: -90px;
+    border-radius: 16px;
+    position: relative;
+    top : 150px;
+    left: 10px;
+    box-shadow: 0px 0px 53px 22px rgba(0, 0, 0, 0.25);
+}
+.container-title{
+    width:997.57px;
+    height: 62px;
+    color: #11420D;
+    text-align: center;
+    margin: 0 auto;
+    /* position: relative; */
+  
+}
+.ttl{
+    color: #D0F26D;
+    /* font-family: Vazirmatn; */
+    font-weight: 400px;
+    font-size: 40px;
+    line-height: 62px;
+     margin: 0;
+
+}
+.container-text{
+     width:1030;
+    height: 150px;
+    background-color: #246D1F;
+    border-bottom-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+    text-align: center;
+    line-height: 150px;
+
+}
+.description{
+    color: #EDFFD4;
+}
+.container-text p {
+  margin: 0;
+  padding: 0;
+}
+
+.parent{
+   width: 100%;
+  height: 100vh;
+    background: linear-gradient(135deg,#50D53E,#185216);
+    position: relative;
+    overflow: hidden;
+}
+.diagonal {
+  position: absolute;
+  width: 200%;
+  height: 200px;
+  left: -50%;
+  transform: rotate(45deg);
+ 
+}
+.first{
+background: linear-gradient(
+  to right, 
+  #000000 0%, 
+  #14103F00 100%
+  );    
+top:190%;
+
+}
+.second{
+    background: linear-gradient(
+  to right, 
+  #000209 0%, 
+  #1A224F00 100%
+  );   
+    top: 151.7%;
+
+}
+.third{
+       background: linear-gradient(
+  to right, 
+  #0a4907 0%, 
+  #1A224F00 100%
+  );  
+    top: 113.6%;
+}
